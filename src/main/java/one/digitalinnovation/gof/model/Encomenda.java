@@ -16,11 +16,22 @@ public class Encomenda {
     @ManyToOne
     private Cliente cliente;
     @ManyToOne
-    private Endereco EnderecoDestino;
+    private Endereco EnderecoOrigem;
     @Enumerated(EnumType.STRING)
     private TipoFrete tipo;
     private BigDecimal valorFrete;
-    private double distancia;
+    private Double distancia;
+
+    public Encomenda(double peso, Cliente cliente, Endereco enderecoOrigem, TipoFrete tipo, BigDecimal valorFrete, Double distancia) {
+        this.peso = peso;
+        this.cliente = cliente;
+        EnderecoOrigem = enderecoOrigem;
+        this.tipo = tipo;
+        this.valorFrete = valorFrete;
+        this.distancia = distancia;
+    }
+
+    public Encomenda() {}
 
     public double getPeso() {
         return peso;
@@ -30,12 +41,8 @@ public class Encomenda {
         this.peso = peso;
     }
 
-    public Endereco getEnderecoDestino() {
-        return EnderecoDestino;
-    }
-
-    public void setEnderecoDestino(Endereco enderecoDestino) {
-        this.EnderecoDestino = enderecoDestino;
+    public void setEnderecoOrigem(Endereco enderecoOrigem) {
+        this.EnderecoOrigem = enderecoOrigem;
     }
 
     public Cliente getCliente() {
@@ -52,5 +59,33 @@ public class Encomenda {
 
     public void setNumeroSerie(UUID numeroSerie) {
         this.numeroSerie = numeroSerie;
+    }
+
+    public Endereco getEnderecoOrigem() {
+        return EnderecoOrigem;
+    }
+
+    public TipoFrete getTipo() {
+        return tipo;
+    }
+
+    public void setTipo(TipoFrete tipo) {
+        this.tipo = tipo;
+    }
+
+    public BigDecimal getValorFrete() {
+        return valorFrete;
+    }
+
+    public void setValorFrete(BigDecimal valorFrete) {
+        this.valorFrete = valorFrete;
+    }
+
+    public Double getDistancia() {
+        return distancia;
+    }
+
+    public void setDistancia(Double distancia) {
+        this.distancia = distancia;
     }
 }

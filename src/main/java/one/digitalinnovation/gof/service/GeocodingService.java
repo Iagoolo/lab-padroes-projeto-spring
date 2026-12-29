@@ -1,5 +1,8 @@
 package one.digitalinnovation.gof.service;
 
-public interface GeocodingService {
+import one.digitalinnovation.gof.dto.Coordenadas;
+import one.digitalinnovation.gof.model.Endereco;
 
+public interface GeocodingService {
+    Coordenadas descobrirCoordenadas(Endereco endereco);
 }

@@ -48,7 +48,7 @@ public class GeocodingServiceImpl implements GeocodingService {
         String lon = lista.get(0).getLon();
 
         if (lat == null || lon == null || lat.isBlank() || lon.isBlank()) {
-            throw new IllegalArgumentException("Coordenadas não encontradas");
+            throw new IllegalArgumentException("Coordenadas não encontradas!");
         }
 
         return new Coordenadas(Double.parseDouble(lat), Double.parseDouble(lon));

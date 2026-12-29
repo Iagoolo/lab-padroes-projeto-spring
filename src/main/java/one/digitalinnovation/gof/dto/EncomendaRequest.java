@@ -2,8 +2,6 @@ package one.digitalinnovation.gof.dto;
 
 import one.digitalinnovation.gof.model.frete.TipoFrete;
 
-import java.util.UUID;
-
 public class EncomendaRequest {
     private final Long clienteId;
     private final String cepOrigem;

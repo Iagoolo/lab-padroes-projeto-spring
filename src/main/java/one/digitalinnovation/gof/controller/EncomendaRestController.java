@@ -3,7 +3,6 @@ package one.digitalinnovation.gof.controller;
 import one.digitalinnovation.gof.dto.EncomendaRequest;
 import one.digitalinnovation.gof.model.Encomenda;
 import one.digitalinnovation.gof.service.EncomendaService;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
